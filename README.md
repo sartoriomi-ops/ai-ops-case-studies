@@ -12,7 +12,7 @@
 ![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
-Built and maintained by [Michelle Sartorio](https://michellesartorio.com).
+Built and maintained by [Michelle Sartorio](https://michellesartorio-site.vercel.app).
 
 </div>
 
@@ -34,12 +34,13 @@ Built and maintained by [Michelle Sartorio](https://michellesartorio.com).
 Every case study follows the same format:
 
 ```
-1. Problem        What manual task needed automating
-2. Stack          Tools and APIs used
-3. Flow diagram   Visual map of the automation
-4. Iterations     What changed from v1 to current
-5. Failures       What broke and how it was fixed
-6. Result         Measurable outcome
+1. Problem             What manual task needed automating
+2. Stack               Tools and APIs used
+3. Flow diagram        Visual map of the automation
+   └ Output structure  What the final output looks like
+4. Prompt iterations   What changed from v1 to current
+5. Failures fixed      What broke and how it was fixed
+6. Result              Measurable outcome
 ```
 
 ---
@@ -50,6 +51,7 @@ Every case study follows the same format:
 |---|---|
 | `morning-briefing/` | Full case study: problem, stack, flow, iterations, failures, result |
 | `reel-transcriber/` | Full case study: problem, stack, flow, iterations, failures, result |
+| `<case>/assets/` | Flow diagrams and output screenshots referenced by each case study README |
 
 ---
 
@@ -63,7 +65,7 @@ The case studies document every failure and fix. That is the real value. Anyone 
 
 <div align="center">
 
-Full write-ups with visuals live on the [portfolio site](https://michellesartorio.com).
+Full write-ups with visuals live on the [portfolio site](https://michellesartorio-site.vercel.app).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-michellesartorio.com-58A6FF?style=flat-square&logo=googlechrome&logoColor=white)](https://michellesartorio.com)
 
