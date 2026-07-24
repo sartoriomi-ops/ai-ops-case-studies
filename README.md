@@ -34,12 +34,12 @@ Built and maintained by [Michelle Sartorio](https://michellesartorio.com).
 Every case study follows the same format:
 
 ```
-1. Problem        What manual task needed automating
-2. Stack          Tools and APIs used
-3. Flow diagram   Visual map of the automation
-4. Iterations     What changed from v1 to current
-5. Failures       What broke and how it was fixed
-6. Result         Measurable outcome
+1. Problem            What manual task needed automating
+2. Stack              Tools and APIs used
+3. Flow diagram       Visual map of the automation
+4. Prompt iterations  What changed from v1 to current
+5. Failures fixed     What broke and how it was fixed
+6. Result             Measurable outcome
 ```
 
 ---
@@ -48,8 +48,8 @@ Every case study follows the same format:
 
 | Folder | Contents |
 |---|---|
-| `morning-briefing/` | Full case study: problem, stack, flow, iterations, failures, result |
-| `reel-transcriber/` | Full case study: problem, stack, flow, iterations, failures, result |
+| `morning-briefing/` | Full case study: Problem, Stack, Flow diagram, Prompt iterations, Failures fixed, Result |
+| `reel-transcriber/` | Full case study: Problem, Stack, Flow diagram, Prompt iterations, Failures fixed, Result |
 
 ---
 
