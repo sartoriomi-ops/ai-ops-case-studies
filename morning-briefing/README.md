@@ -74,4 +74,4 @@ The briefing runs every single day at 08:00 with zero manual input. It takes und
 
 ---
 
-Full write-up with visuals on the [portfolio site](https://michellesartorio-site.vercel.app/case-studies/morning-briefing).
+Full write-up with visuals on the [portfolio site](https://michellesartorio.com/case-studies/morning-briefing).
