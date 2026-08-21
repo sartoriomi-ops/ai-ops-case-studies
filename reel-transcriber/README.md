@@ -57,4 +57,4 @@ I use the bot multiple times a day. Send a link, get a structured transcript in 
 
 ---
 
-Full write-up with visuals on the [portfolio site](https://michellesartorio-site.vercel.app/case-studies/reel-transcriber).
+Full write-up with visuals on the [portfolio site](https://michellesartorio.com/case-studies/reel-transcriber).
