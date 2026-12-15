@@ -25,7 +25,7 @@ Built and maintained by [Michelle Sartorio](https://michellesartorio.com).
 | 1 | **[Morning Briefing](morning-briefing/)** | Multi-source AI orchestration. Pulls weather, calendar, tasks, and news into one daily Telegram message. | 🟢 Live |
 | 2 | **[Reel Transcriber Bot](reel-transcriber/)** | Instagram reel transcription via Telegram bot. Send a link, get a transcript. | 🟢 Live |
 
-> 🟢 Live = running daily in production
+> 🟢 Live = running in production today
 
 ---
 

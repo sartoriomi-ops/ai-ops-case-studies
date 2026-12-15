@@ -8,13 +8,13 @@ Every morning I was doing the same routine: check the weather, open my calendar,
 
 ## Stack
 
-Two connected Make.com scenarios power the system. A feeder bot called Claude Sessions Sync runs every hour, pulling session logs from Notion, iterating through entries, and logging them into Google Sheets. The Morning Briefing scenario runs once daily at 08:00, pulling from that same sheet plus a weather API, Google Calendar, and three RSS feeds. Claude API synthesizes everything into a single structured Telegram message.
+Two connected Make.com scenarios power the system. A feeder bot called Claude Sessions Sync ran every hour (it's paused for now), pulling session logs from Notion, iterating through entries, and logging them into Google Sheets. The Morning Briefing scenario runs once daily at 08:00, pulling from that same sheet plus a weather API, Google Calendar, and three RSS feeds. Claude API synthesizes everything into a single structured Telegram message.
 
 **Services used:** Make.com, Claude API, Notion API, Google Sheets, Google Calendar, Weather API, RSS, Telegram Bot API
 
 ## Flow diagram
 
-### Layer 1: Claude Sessions Sync (runs every hour)
+### Layer 1: Claude Sessions Sync (every hour, paused for now)
 
 Notion (API call) → Iterator → Google Sheets (add row) → Notion (API call)
 
@@ -70,8 +70,8 @@ Three things broke during development:
 
 ## Result
 
-The briefing runs every single day at 08:00 with zero manual input. It takes under 2 minutes to read. What used to be 10-20 minutes of scattered tab-hopping is now a single Telegram message connecting yesterday's work to today's priorities. The scenario uses about 133 Make.com credits per week and has been running in production daily without interruption.
+The briefing runs every single day at 08:00 with zero manual input. It takes under 2 minutes to read. What used to be 10-20 minutes of scattered tab-hopping is now a single Telegram message connecting yesterday's work to today's priorities. The scenario uses about 133 Make.com credits per week and the briefing still runs in production every day; the hourly sessions feeder is paused for now.
 
 ---
 
-Full write-up with visuals on the [portfolio site](https://michellesartorio-site.vercel.app/case-studies/morning-briefing).
+Full write-up with visuals on the [portfolio site](https://michellesartorio.com/case-studies/morning-briefing).
