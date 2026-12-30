@@ -26,7 +26,7 @@ This keeps Google Sheets updated with my latest work sessions so the briefing al
 
 1. Google Sheets — pull yesterday's session logs from the sync bot
 2. Text Aggregator — merge sheet data into one block
-3. Weather API — fetch today's forecast for Netanya
+3. Weather API — fetch today's forecast
 4. Google Calendar — pull today's events
 5. RSS Feed 1 — fetch latest AI news
 6. RSS Feed 2 — fetch latest AI news
@@ -50,13 +50,11 @@ The briefing is not a summary. It is a strategic briefing with six sections:
 - **CONTENT NUDGE:** A specific content suggestion with platform, angle, and hook
 - **CALENDAR:** Today's events
 
-![Telegram briefing output](./assets/output-telegram-briefing.png)
-
 ## Prompt iterations
 
 The first Claude prompt produced a wall of text. No sections, no structure, no strategic thinking. It read like a generic news digest.
 
-I rewrote it in three rounds. First, I added explicit section headers so the output had a predictable shape every morning. Second, I changed the tone from corporate report to direct and conversational, the way I would brief myself. Third, and this was the biggest change, I gave Claude context about my brands and goals so it could connect news to my positioning. That turned the AI SIGNAL section from "here is what happened in AI" into "here is what this means for ElleMentys." The CONTENT NUDGE section came from the same shift: once Claude understood my brands, it started suggesting specific content angles tied to what I shipped the day before.
+I rewrote it in three rounds. First, I added explicit section headers so the output had a predictable shape every morning. Second, I changed the tone from corporate report to direct and conversational, the way I would brief myself. Third, and this was the biggest change, I gave Claude context about my brands and goals so it could connect news to my positioning. That turned the AI SIGNAL section from "here is what happened in AI" into "here is what this means for my work." The CONTENT NUDGE section came from the same shift: once Claude understood my brands, it started suggesting specific content angles tied to what I shipped the day before.
 
 ## Failures fixed
 
