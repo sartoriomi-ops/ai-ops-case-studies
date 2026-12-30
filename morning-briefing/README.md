@@ -50,8 +50,6 @@ The briefing is not a summary. It is a strategic briefing with six sections:
 - **CONTENT NUDGE:** A specific content suggestion with platform, angle, and hook
 - **CALENDAR:** Today's events
 
-![Telegram briefing output](./assets/output-telegram-briefing.png)
-
 ## Prompt iterations
 
 The first Claude prompt produced a wall of text. No sections, no structure, no strategic thinking. It read like a generic news digest.
